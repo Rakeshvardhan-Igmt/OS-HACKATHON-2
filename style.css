@@ -1,0 +1,36 @@
+body {
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+  padding: 20px;
+}
+
+h1 {
+  color: #38bdf8;
+}
+
+.controls {
+  margin-bottom: 20px;
+}
+
+input, select, button {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  background: #38bdf8;
+  cursor: pointer;
+}
+
+pre {
+  background: #1e293b;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+canvas {
+  margin-top: 20px;
+}
